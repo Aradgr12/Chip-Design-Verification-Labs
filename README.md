@@ -1,0 +1,19 @@
+# Chip Design & Verification Labs
+
+Lab projects from the **Google x NVIDIA Chip Design & Verification** program at Reichman University (AI Tech School). Each lab is designed top-down, written in Verilog / SystemVerilog, simulated in Vivado, and tested on a **Digilent Nexys A7** board.
+
+| Lab | Topic | Key concepts |
+|-----|-------|--------------|
+| [Lab02](Lab02-8bit-Adder-Beh-vs-Str) | 8-bit adder | Behavioral vs. structural modeling, hierarchical design |
+| [Lab03](Lab03-7Segment-Controller) | 7-segment display controller | Time-multiplexed display, decoder, refresh counter |
+| [Lab04](Lab04-UART-TX-Controller) | UART transmitter | FSM, baud-rate generation, serial framing (start / data / stop bits) |
+| [Lab05](Lab05-UART-TRX-Controller) | UART transceiver (TX + RX) | RX 16x oversampling, PHY/MAC split, message parsing, SystemVerilog, self-checking testbenches |
+| [Lab07](Lab07-Register-Files-and-DDS-PWM) | Control register files + DDS for PWM | Register files over UART (read / write), address decode, counters, sw reset and enable, DDS patterns, joint project |
+
+## Tools
+
+Verilog · Vivado (synthesis, implementation, xsim) · Nexys A7-100T
+
+## Structure
+
+Each lab folder contains its RTL sources, testbench, constraints file, and (where available) simulation screenshots.
