@@ -9,11 +9,12 @@ Lab projects from the **Google x NVIDIA Chip Design & Verification** program at 
 | [Lab04](Lab04-UART-TX-Controller) | UART transmitter | FSM, baud-rate generation, serial framing (start / data / stop bits) |
 | [Lab05](Lab05-UART-TRX-Controller) | UART transceiver (TX + RX) | RX 16x oversampling, PHY/MAC split, message parsing, SystemVerilog, self-checking testbenches |
 | [Lab07](Lab07-Register-Files-and-DDS-PWM) | Control register files + DDS for PWM | Register files over UART (read / write), address decode, counters, sw reset and enable, DDS patterns, joint project |
+| [Lab08](Lab08-Image-UART-FIFO-Back-Pressure) | Image transfer over UART with FIFO back-pressure | ROM image in Block RAM, show-ahead FIFO with programmable thresholds, RTS/CTS flow control, sequencer, class-based SV testbenches with SVA, board test up to 12 Mbps, joint project |
 
 ## Tools
 
-Verilog · Vivado (synthesis, implementation, xsim) · Nexys A7-100T
+Verilog · SystemVerilog · Vivado (synthesis, implementation, xsim) · Python (pyserial) · Nexys A7-100T
 
 ## Structure
 
-Each lab folder contains its RTL sources, testbench, constraints file, and (where available) simulation screenshots.
+Each lab folder contains its RTL sources, testbenches, constraints file, and (where available) simulation screenshots and a lab report.
